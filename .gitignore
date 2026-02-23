@@ -1,0 +1,62 @@
+# Keil uVision Project Files
+*.uvguix.*
+*.bak
+*.dep
+*.uvopt
+*.plg
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.lnp
+*.axf
+*.htm
+*.sct
+*.tra
+
+# Build Outputs
+**/out_*/
+**/Objects/
+**/Listings/
+*.bin
+*.hex
+*.elf
+
+# Debug Files
+JLinkLog.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# Temporary and log files
+*.tmp
+*.log
+unused_*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data files (uncomment if you want to exclude CSV logs)
+# *.csv
+
+# IDE / Editor
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
